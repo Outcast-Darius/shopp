@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homepage</title>
+    <meta http-equiv="refresh" content="100000">
+    <style>
+        body{
+            background-color: #141414;
+            color: white;
+            justify-content: center;
+            margin: 0;
+           max-width: 1024px;flex-direction: column;
+           display: flex;
+        }
+        .home{
+            background-color: transparent;
+            box-shadow: 0 0 25px;
+            margin: 0;
+            padding: 5px ;
+            max-width: 100%;margin-left: 20%;
+            
+            margin-bottom: 20px;
+        }
+        .card-container{
+            display: flex;
+            flex-wrap: wrap;
+            gap: 25px;
+            justify-content: center;
+            
+        }
+        .card{
+            background: #fff;
+            width: 250px;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px black;
+            padding: 15px;
+            color: black;
+            text-align: center;
+            
+        }
+        .card:hover{
+            box-shadow: 0 5px 10px blue;
+            transition: .3s ease-in-out;
+            width: 260px;
+        }
+        .card h2{
+            font-size: 1.2em;
+            margin: 10px 0;
+        }
+        .card img{
+            width: 250px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 6px;
+            border-block-end: 4px solid rgb(250, 59, 1);
+        }
+        .card button{
+            background: #ff6f00;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+        .card button:hover{
+            background: #e65c00;
+            padding: 12px 20px;
+            transition: .5s ease;
+        }
+        .card .Price{
+            font-weight: bolder;
+            margin: 10px;
+            color: #02f002;
+        }
+        .card .initial{
+            color: rgb(255,0,0);
+            text-decoration: line-through;
+            text-decoration-style: double;
+        }
+        .slider{
+            height: 400px;
+            width: 80%;
+            overflow: hidden;
+            margin-left: 9%;
+            border-radius: 10px;
+            background: gray;
+            
+        }
+        .slides{
+            width: 320%;
+            display: flex;
+            border-radius: 10px;
+            animation: slide 5s infinite;
+            animation-delay: .2ms;
+            animation-direction: alternate-reverse;
+        }
+        h1{
+            margin-left: 40%;
+            color: #e65c00;
+            font-size: 1.5em;
+        }
+        h2{
+            color: #e65c00;
+            margin-left: 40%;
+        }
+        .slide{
+            height: auto;
+            width: 80%;
+            border-radius: 10px;
+            padding-left:20px;
+            object-fit: contain;
+            image-orientation: flip;
+        }
+        @keyframes slide{
+            0%{transform: translateX(-800px);}
+            50%{transform: translateX(-1600px);}
+            100%{transform: translateX(-2400px);}
+            125%{transform: translateX(-3200px);}
+            150%{transform: translateX(-800px);}
+        }
+        nav{
+            background-color: white;
+            width: 60%;
+            border-radius: 10px;
+            height: 35px;
+            box-shadow: 0 0 10px;
+            padding-top: 10px;
+            color: black;
+            margin-left: 8%;
+            margin-bottom: -39px;
+            padding-left: 50px;
+            margin-top: 10px;
+            
+        }
+        h3{
+            color: #e65c00;
+            font-size: 2.0em;
+            margin-left: 30%;
+            margin-top: 5px;
+            background: rgb(71, 70, 70);
+            align-self: center;
+            width: 30%;
+            box-shadow: 0 5px 20px black;
+            border-radius: 5px;     
+            margin-bottom: 0;
+            text-align: center;
+
+
+        }
+        #log{
+            margin-left: 82%;
+            height: 30px;
+            border-radius: 10px;
+            background-color: rgb(194, 191, 191);
+            padding: auto;
+            border: 0;
+            margin-top: 0;
+            width: 75px;
+        }
+        #log:hover{
+            background-color: rgb(4, 243, 75);
+            padding: 5px ;
+            box-shadow: 0 5px 10px;
+            border: 0;
+            transition: .3s ease-in-out;
+        }
+        #log a:hover{
+            color: white;
+            font-size: 1.0em;
+            transition: .5s ease-in-out;
+        }
+        a{
+            color: black;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+        nav a:nth-child(4){
+            margin-left: 10%;margin-right: 0;
+        }
+        nav a:nth-child(3){
+            margin-left: 10%;
+        }
+        nav a:nth-child(2){
+            margin-left: 10%;
+        }
+        nav a:hover{
+            border-block-end: 2px solid black;
+            font-weight: bold;
+        }
+        small{
+            color: rgb(2, 247, 43);
+        }
+        footer{
+            display: flex;margin-left: 40%;
+        }
+        footer li{
+            list-style: none;
+            text-align: justify;
+            margin-left: 20px;
+            color: black;
+            text-shadow: 1px 1px 10px white;
+        }
+        footer a:hover{
+            color: blue;
+            text-decoration: underline;}
+        #p{
+            margin-left: 30%;
+            color: rgb(3, 23, 138);
+        }
+        #dark{
+            margin-left: 88%;
+            margin-top: 0;
+            
+        }
+        #dark{
+            border-radius: 10px;
+            margin-top: 0;
+            height: 25px;
+            margin-bottom: 0px;
+            border: 0;box-shadow: 1px 2.5px 1px;
+        }
+        
+        hr{
+            color: #181818;
+            box-shadow: 0 3px 30px;
+            height: 5px;
+        }
+        header{
+            background-color: azure;
+            box-shadow: 0 5px 10px black;
+            border-radius: 5px;
+            padding-top: 5px;
+            border: 0;    
+            
+            height: 130px;
+            margin-bottom: 10px;
+            padding-bottom: 40px;
+            margin-left: 18%;
+        }
+        .logging{
+      margin-left: 82%;
+      width: 40px;
+      height:45px;
+      overflow: hidden;
+      padding: 0;
+      border-radius: 50%;
+      box-shadow: 0 0 10px #02f002;
+      display: block;
+      justify-content: top;
+      margin-top: 0;      
+    }
+    .logging img{
+      width: 100%;
+      background-image: none;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 50%;
+      display: block;
+    }
+    #now{
+        color: #008000;
+        font-weight: bolder;
+    }
+    
+    </style>
+</head>
+<body>
+    <header>
+      <h3>OPG </h3> 
+      
+      <nav>
+        <a href="HOME.HTML">🏠Home</a>
+        <a href="PRODUCT.HTML">🧩Products</a>
+        <a href="OFFERS.HTML">🏢Promos</a>
+        <a href="ABOUT.HTML">About</a>
+    </nav>
+<div class="logging" id="logging">
+  <a href="ACCOUNT.HTML"><img src="Image5.jpg" alt="profile picture" title="OPG USER ACCOUNT"></a>
+</div>
+    <button id="log"><a href="PROFILE.HTML">Sign In</a></button>
+    <p id="mode">
+       <!--<BUTTON class="mode" id="flip" onclick="bg()">Light</BUTTON>-->
+        <BUTTON class="mode" id="dark" onclick="bgy()">🔆 Light</BUTTON>
+    </p>
+    </header>
+    
+    <!--<hr width="100%" color="black">-->
+    <section class="home">
+        <!--<BUTTON id="flip" onclick="bg()">Light</BUTTON>-->
+        <h1>What's New?!</h1>
+        <div class="slider">
+            <div class="slides">
+                <img src="Image25.jpg" class="slide" alt="new in market">
+                <img src="Image23.jpg" class="slide" alt="new in market">
+                <img src="Image17.jpg" class="slide" alt="new in market">
+                <img src="Image26.jpg" class="slide" alt="new in market">
+                <!--<img src="Image20.jpg" class="slide" alt="new in market">
+                <img src="Image15.jpg" class="slide" alt="new in market">
+                <img src="Image12.jpg" class="slide" alt="new in market">-->
+            </div>
+        </div>
+        <h2>TODAY'S PROMO<br> <small>Promo Ends at 8.00 P.M</small></h2>
+        <p id="p">Hurry and use the opportunities before the offer ends!</p>
+        <HR width="100%" color="GREEN" >
+        <DIV class="card-container" id="offer">
+
+        </DIV>
+    </section>
+    <footer>
+        <li>&copy; OUTCAST DHO</li>
+        <LI><a href="T&C.HTML">T&C</a></LI>
+        <LI>@2025</LI>
+    </footer>
+    <script>
+        const items=[
+        {
+            name:"fresh fri cooking oil",
+            Description:"5L Premium Fortified Cooking Oil.",
+            Price:"999",
+            price:"1500",
+            image:"image23.jpg",
+            category:"Spices"
+        },
+        {
+            name:"Pishori Premium rice",
+            Description:"5kg pack soft and fluffy white rice.",
+            Price:"500",
+            price:"800",
+            image:"image13.jpg",
+            category:"Grains"
+        },
+        {
+            name:"Delamere Premium Yoghurt",
+            Description:"400g with real wild berries.",
+            Price:"90",
+            price:"200",
+            image:"image17.jpg",
+            category:"Dairy"
+        },
+        {
+            name:"AIR MAX 1",
+            Description:"Fashion and high quality shoes.",
+            Price:"2999",
+            price:"3500",
+            image:"image12.jpg",
+            category:"Clothing"
+        }
+        ];
+        const offerItem=document.getElementById('offer');
+
+        function displayProducts(filteredItems){
+            offerItem.innerHTML='';
+            filteredItems.forEach(item=>{
+                const card=document.createElement('div');
+                card.classList.add('card');
+
+                card.innerHTML=`<img src="${item.image}" alt="${item.name}">
+                <h2>${item.name}</h2>
+                <p> ${item.Description}</p>
+                <p class="initial">ksh.${item.price}</p>
+                <p class="Price"><span id="now">NOW </span>Ksh ${item.Price}</p>
+                <button data-id='productId'>Add to Cart</button>
+                `;   
+                
+                offerItem.appendChild(card);
+            });
+        }
+        displayProducts(items);
+
+       
+
+        function bgy(){
+            const back=document.getElementById('dark');
+
+            back.addEventListener("click",()=>{
+                background=document.body.style.background;
+                let title=document.getElementById("dark");
+                if(background==='white'){
+                    document.body.style.background="#161616";
+                    title.innerText="🌓 Dark";
+                    title.style.background="grey";
+                }
+                else{
+                   document.body.style.background="white";
+                   title.innerText="🔆 Light";
+                   title.style.background="white";              
+                }
+            });
+        }// this program codes were written by Outcast DHO '''''' Outcast @2025
+        function bag(){
+            document.body.style.background="white";
+        }
+        window.onload=bag();
+
+      window.onload=warning();
+
+        function warning(){
+
+            alert("DISCLAIMER  ⚠! DISCLAIMER ⚠! \n \n PLEASE NOTE the products and their prices are NOT real, it is only for showcasing purposes. Enjoy your time in the website.\n \n \n OPG SUPERMARKET,,,save for Life.");
+            alert("WARNING ⚠!\n DO NOT USE YOUR ACTUAL PASSWORDS,ACCOUNT NUMBERS OR PIN as they might be vulnarable to XSS.");
+        }
+        // this program codes were written by Outcast DHO '''''' Outcast @2025
+
+        document.addEventListener('DOMContentLoaded', () => {
+    const logg=document.getElementById("logging");
+    const but=document.getElementById("log");
+    let sign=JSON.parse(localStorage.getItem("logging"));
+    
+      if(sign){
+        logg.style.display="block";
+        but.style.display="none";
+      }
+      else{
+        logg.style.display="none";
+        but.style.display="block";
+      }
+// this program codes were written by Outcast DHO '''''' Outcast @2025
+    });
+    </script>
+</body>
+</html>
